@@ -1,0 +1,60 @@
+{
+  "task": "PST900",
+  "scientific_protocol": "PST900-rgbt-matched5-v1",
+  "status": "CPU_READY_NOT_GPU_EXECUTED",
+  "bridge_commit": "4304edcea8eba15926c8720940379b563f4b60e4",
+  "comparison_original_commit": "4844924abda45124cac21420becd434c61a1ddf1",
+  "bridge_source_sha256": {
+    "experiments/r2d/models.py": "dbd0b8a18f397698bce23ed4c72e8e5bdb6a2546f2afd399e0f7a45dec453acd",
+    "experiments/r2c/protocol.py": "6bcb6651bd8b4d66a1ba3e0739981cf67e9b1450a89101e14474a9a46d7bac05",
+    "experiments/r2b/controls.py": "d0a6d44efa15c4e3b3144b23d8cde5a3cae7ad5e1787fd0484e686266d59b479",
+    "experiments/r1c/state.py": "793248387d9cace76e6140b32a41ddc8ef61c59548a5f763ed0f61ad9ddf2f3f",
+    "experiments/r1d/state.py": "0cd0931cb94750b53f9e62e754be82f844a6c90e3c10afd78216f13471fe56c4",
+    "experiments/r2a/run.py": "def2fc203aed104725097df0986fe47b39c8cbd9cca7080d98b31237babd0d67",
+    "experiments/r1c/pilot.py": "c166482d014a0bf9b8ba9ecef1a6e4e2f05a24747d3f177c518a99b2d1902852",
+    "configs/R2c_protocol.json": "ff4227150ff90e85dc84e72318905c4771f6238429d080968efa14fe2cd2ae4a"
+  },
+  "upstream_commit": "98ba3c6938d29169bbd27f91519084bb462561df",
+  "init_sha256": "dbc0cc4f5ec0e45db5fba7c939d2c7d9b617e891ac10766912a8d604c37c5e47",
+  "files_sha256": {
+    "dispatch.py": "e66f317e668a3d74c2d862830cf27181a5869e703b2f40969f470e92558045f9",
+    "smoke.py": "8663778c22059d73477dc672244b8313ffcba83dbf0110b55dd2e31e09f12d82",
+    "archive.py": "1e5f4fccd00e913fd0350b940893336854af61996d1b47f81e72bb60a194eb54",
+    "data_audit.py": "7fa624bcf664732f7b3ec08e5399b1c9ff76ea23dfd059605ffa8c390c4fec5f",
+    "common.py": "876050cd1ad29283d1aafc50a6bf796ad30d00466cc6e92f46b8a553811a0e64",
+    "run_pst.py": "3a573a06d0912ce9f09bb19c7c8d294c61147ef35a313a5f676a7eadb882bca4",
+    "score.py": "95461ff22f0a47c70e3eddc72ad960fbc7f8b85303773dc0b2b6b559974f3e54",
+    "optional_occlusion.py": "eae385999005aa2b0c28edfee92e2dd05e5c5e417032568febe7caa8ae8e76c3",
+    "cpu_check.py": "6302cb50abf04d73552d9fc17e0794fbd2eadc37e55826d5978b86b2757e081a",
+    "test_queue.py": "de61eea168937ac14ac03ea069fc1d80b32e17037491cf1eaecaa0a8961bd17a",
+    "resume_fixture.py": "2103927f35cf43534e1b63c9fef81d9e31b5bed4c05dcd844d0eacf84a800be2",
+    "preflight.py": "0b50aba3cd05f6be556a0ca5e07b1912ea78a3ec87212b77957b305dcfd73151",
+    "PROTOCOL.md": "0adc744a25359b84614ae720e76cebe1719d3540e051e228a9b8fadf09354046",
+    "inventory.json": "ae0bc6fa331424398fc7ec6d30dd3c9a7e8feaab289bc6d2a39009a30e58bb10",
+    "data_receipt.json": "be509b5718151fa3bdfdf2ae1def409cb20d3bab99a4a5d1c98ee6f53dc9fc76",
+    "manifest.json": "776a65814d9aed3f6d23234aff170531dbbe003c7150f53bf93074fd049e2f3b",
+    "split.json": "0b907ef01721412586adf0d0a7ed330130e4a21ce5ded39a1ae3037f7a2f4574",
+    "cpu_receipt.json": "952969c7ad94e990112abc056e9707c8bf48d7b2413c308adbaed7cb1052f0b6",
+    "queue_test_receipt.json": "3c3e8ce90360cd36ea2b6adcca92896cd03ce48f31d1feec19b642506e9dc1bb",
+    "resume_test_receipt.json": "f175d18660a0413158aecf2c9a701f17a59d18d2d7c39c997be7c8444f9701bd"
+  },
+  "python": "3.11.11",
+  "torch": "2.2.2+cu121",
+  "cv2": "4.9.0",
+  "seeds": [
+    3407,
+    3408,
+    3409,
+    3410,
+    3411
+  ],
+  "arms": [
+    "ssm",
+    "cnn",
+    "attention"
+  ],
+  "n_eval_pairs": 288,
+  "n_runs": 15,
+  "end_epoch": 5,
+  "outputs": "<LOCAL_RUN_DIRECTORY_REDACTED>"
+}

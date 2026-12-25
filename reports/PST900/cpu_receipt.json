@@ -1,0 +1,42 @@
+{
+  "status": "PASS_CPU_ONLY",
+  "cuda_initialized": false,
+  "torch": "2.2.2+cu121",
+  "cv2": "4.9.0",
+  "numpy": "1.26.4",
+  "model_init": {
+    "ssm": {
+      "trainable_parameters": 48286976,
+      "optimizer_tensors": 668,
+      "common_initial_state": "d9344e5d51dcdd7f011c9656afd5714c189c54a0cb240670ada2e218fb4c58ed",
+      "all_trainable": true
+    },
+    "cnn": {
+      "trainable_parameters": 48275744,
+      "optimizer_tensors": 556,
+      "common_initial_state": "d9344e5d51dcdd7f011c9656afd5714c189c54a0cb240670ada2e218fb4c58ed",
+      "all_trainable": true
+    },
+    "attention": {
+      "trainable_parameters": 48296960,
+      "optimizer_tensors": 556,
+      "common_initial_state": "d9344e5d51dcdd7f011c9656afd5714c189c54a0cb240670ada2e218fb4c58ed",
+      "all_trainable": true
+    }
+  },
+  "training_augment_sha256_first3": {
+    "ssm": "0d114892faeecd6bb111c8b173601236f3d225b707a4294708ec29f77da28a0a",
+    "cnn": "0d114892faeecd6bb111c8b173601236f3d225b707a4294708ec29f77da28a0a",
+    "attention": "0d114892faeecd6bb111c8b173601236f3d225b707a4294708ec29f77da28a0a"
+  },
+  "checks": [
+    "all three actual Sigma-Tiny models constructed on CPU, canonical common digest",
+    "known exact parameter gaps/optimizer coverage",
+    "two widened fusion CPU forwards",
+    "actual on-train matched augmentation and internal-canvas masks",
+    "golden native label geometry, confusions and mAcc/mIoU, seed pairing",
+    "masked loss gradient equivalence",
+    "five complete sampler epochs and tail"
+  ],
+  "gpu_forward": "NOT_RUN; custom CUDA scan; awaits exclusive release"
+}

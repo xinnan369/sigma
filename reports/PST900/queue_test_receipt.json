@@ -1,0 +1,15 @@
+{
+  "status": "PASS_CPU_ONLY",
+  "gpu_used": false,
+  "real_test_metrics": 0,
+  "tests": [
+    "8 scripts parse",
+    "fresh GPU queue denied with no release",
+    "missing seal and corrupted PNG denied",
+    "15-run miniature cutoff + hash chain",
+    "paired bag and training-seed bootstrap zero/sign references",
+    "7 qualitative-case tags deterministic",
+    "heldout labels rejected during train and prediction"
+  ],
+  "caveat": "No real GPU forward or model metrics in this check"
+}

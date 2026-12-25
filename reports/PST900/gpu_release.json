@@ -1,0 +1,12 @@
+{
+  "GPU_util_pct": 4,
+  "owner_amendment": "10:09 PST900 first; 10:10 allow future validated sharing without mandatory exclusive stop",
+  "local_verified": "2026-12-24T10:13:35.4229078+08:00",
+  "GPU_free_MiB": 23177,
+  "owner_priority_prestart": true,
+  "task": "PST900",
+  "mode": "priority-before-task023",
+  "released_for_execution": true,
+  "no_competing_compute_verified": true,
+  "freeze_sha256": "159d1941792d0ce5120ae35bb10d068c6f70bd6ba1b2f4110ac83928ea2fa8d8"
+}

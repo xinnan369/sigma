@@ -1,0 +1,76 @@
+{
+  "status": "PASS_FOR_PINNED_885",
+  "outer_sha256": "116ee02937a5525c1e471a9c43015d47641ef81f5fe2a3e9c60011db087a9497",
+  "inner_sha256": "131c56b8e5d25f621636edf62a62c3bfd319f3ff74d2067452d4c84e849e78cd",
+  "manifest_sha256": "776a65814d9aed3f6d23234aff170531dbbe003c7150f53bf93074fd049e2f3b",
+  "split_sha256": "0b907ef01721412586adf0d0a7ed330130e4a21ce5ded39a1ae3037f7a2f4574",
+  "crc_all_members": 4438,
+  "archive_train": 597,
+  "archive_test": 288,
+  "documented_by_author": 894,
+  "count_difference": -9,
+  "all_five_modalities_same_stems": true,
+  "retained_modalities": [
+    "rgb",
+    "thermal/AGC",
+    "labels"
+  ],
+  "retained_bytes_by_modality": {
+    "rgb": 2451491595,
+    "thermal": 817622295,
+    "labels": 2966049
+  },
+  "label_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "score_computations": 0,
+  "cross_split_duplicate_audits": {
+    "rgb": {
+      "within_split_duplicate_sets": 0,
+      "cross_split_duplicate_sets": []
+    },
+    "thermal": {
+      "within_split_duplicate_sets": 0,
+      "cross_split_duplicate_sets": []
+    },
+    "joint": {
+      "within_split_duplicate_sets": 0,
+      "cross_split_duplicate_sets": []
+    }
+  },
+  "sequence_groups_train": 27,
+  "sequence_groups_test": 5,
+  "cross_split_bag_overlap": [],
+  "train": 478,
+  "internal_validation": 119,
+  "internal_validation_bags": [
+    2,
+    10,
+    15,
+    17
+  ],
+  "train_views_per_epoch_with_mirror": 956,
+  "updates_per_epoch": 120,
+  "tail": 4,
+  "head_size": 5,
+  "train_presence_counts_per_class": [
+    478,
+    113,
+    209,
+    143,
+    158
+  ],
+  "val_presence_counts_per_class": [
+    119,
+    43,
+    66,
+    46,
+    63
+  ],
+  "test_label_values_only_no_metrics": true,
+  "caveat": "Publisher of mirror is not the original author; no authoritative SHA or proof of equivalence. No guarantee distinct bags represent independent physical sites. Test labels opened for integrity/range only; never evaluated with a model before blind scoring."
+}
