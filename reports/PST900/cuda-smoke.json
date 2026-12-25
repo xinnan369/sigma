@@ -1,0 +1,33 @@
+{
+  "freeze": "159d1941792d0ce5120ae35bb10d068c6f70bd6ba1b2f4110ac83928ea2fa8d8",
+  "status": "PASS",
+  "utc": "2026-12-24T02:14:08.756947+00:00",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "initial_free_bytes": 24436015104,
+  "total_bytes": 25769279488,
+  "arm_receipts": {
+    "ssm": {
+      "loss": 3.568741798400879,
+      "allocated_peak_bytes": 6751854080,
+      "reserved_peak_bytes": 7012876288,
+      "params": 48286976,
+      "optimizer_updates": 0
+    },
+    "cnn": {
+      "loss": 3.6414005756378174,
+      "allocated_peak_bytes": 6147849216,
+      "reserved_peak_bytes": 6375342080,
+      "params": 48275744,
+      "optimizer_updates": 0
+    },
+    "attention": {
+      "loss": 4.43506383895874,
+      "allocated_peak_bytes": 6247973888,
+      "reserved_peak_bytes": 6448742400,
+      "params": 48296960,
+      "optimizer_updates": 0
+    }
+  },
+  "scientific_training_updates": 0,
+  "test_access": false
+}

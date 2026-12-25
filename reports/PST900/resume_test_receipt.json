@@ -1,0 +1,11 @@
+{
+  "status": "PASS_CPU_DRIVER_REPLAY",
+  "steps_per_run": 10,
+  "epochs": 5,
+  "mid_epoch_pause_at_update": 1,
+  "first_epoch_total": 2,
+  "all_loss_and_augmentation_hashes_exact": true,
+  "all_final_model_tensors_bitwise_equal": true,
+  "real_gpu_used": false,
+  "scope": "toy CPU gradients through the actual train_arm transaction code; full CUDA numerical equivalence is not claimed"
+}
